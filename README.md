@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Muhammad Saim - Web Developer | AI Solutions Developer" />
+  <img src="./header.svg" width="100%" alt="Hi, I'm Muhammad Saim - Web Developer | AI Solutions Developer" />
 </p>
 
 I'm a Computer Science student interested in building modern web applications and AI-powered solutions. I enjoy turning ideas into practical digital products through full-stack development, AI integrations, and automation.
@@ -19,7 +19,7 @@ I'm a Computer Science student interested in building modern web applications an
 ## 🛠️ Technologies & Tools
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, Python, FastAPI, Streamlit, Groq API, ChromaDB, RAG, LLM Integration, Git, GitHub, Postman, n8n, VS Code" />
+  <img src="./tech-stack.svg" width="100%" alt="HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, Python, FastAPI, Streamlit, Groq API, ChromaDB, RAG, LLM Integration, Git, GitHub, Postman, n8n, VS Code" />
 </p>
 
 ## 💡 Featured Projects
@@ -40,7 +40,7 @@ A backend banking system built to simulate core banking operations and practice 
 **Stack:** Node.js · Express.js · MongoDB · Mongoose · JWT · bcrypt · Nodemailer · Cookie Parser · dotenv
 
 <p align="center">
-  <img src="./assets/banking-flow.svg" width="100%" alt="Money transfer flow with MongoDB transaction and debit/credit ledger entries" />
+  <img src="./banking-flow.svg" width="100%" alt="Money transfer flow with MongoDB transaction and debit/credit ledger entries" />
 </p>
 
 <details>
@@ -79,5 +79,5 @@ A content management system developed for a news channel.
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Building, learning, and improving one project at a time." />
+  <img src="./footer.svg" width="100%" alt="Building, learning, and improving one project at a time." />
 </p>
