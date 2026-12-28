@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="95" viewBox="0 0 850 95" role="img" aria-label="Building, learning, and improving one project at a time.">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<clipPath id="c"><rect width="850" height="95" rx="16"/></clipPath></defs>
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.a{animation:s 8s linear infinite}.z{animation:s 13s linear infinite}@keyframes s{to{transform:translateX(850px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.mv{display:none}}</style>
+<g clip-path="url(#c)"><rect width="850" height="95" fill="#0d1117"/><path class="a" d="M-850 45 Q-637 15 -425 45 T0 45 T425 45 T850 45 T1275 45 V100 H-850Z" fill="url(#g)" opacity=".25"/>
+<path class="z" d="M-850 55 Q-637 80 -425 55 T0 55 T425 55 T850 55 T1275 55 V100 H-850Z" fill="url(#g)" opacity=".2"/>
+<text x="425" y="56" text-anchor="middle" font-size="17" font-weight="600" fill="#f0f6fc">Building, learning, and improving one project at a time.</text></g>
+<rect x=".5" y=".5" width="849" height="94" rx="16" fill="none" stroke="#30363d"/></svg>
